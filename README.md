@@ -19,10 +19,10 @@ Lately that means **tools for working with Claude**: running many Claude session
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/lakeba/claude-bridge"><img src="https://raw.githubusercontent.com/lakeba/claude-bridge/main/docs/icon.png" width="56" alt=""></a>
-      <h3><a href="https://github.com/lakeba/claude-bridge">Claude Bridge</a></h3>
+      <a href="https://github.com/lakeba/CrossBay"><img src="https://raw.githubusercontent.com/lakeba/CrossBay/main/docs/icon.png" width="56" alt=""></a>
+      <h3><a href="https://github.com/lakeba/CrossBay">CrossBay</a></h3>
       Run all your Claude accounts at once and let their Claude Code sessions talk to each other, as one team.<br><br>
-      <a href="https://lakeba.github.io/claude-bridge/">Website</a> · <a href="https://github.com/lakeba/claude-bridge/releases/latest">Download for Mac</a><br>
+      <a href="https://crossbay.app">crossbay.app</a> · <a href="https://crossbay.app">Download for Mac</a><br>
       <sub>Swift · macOS · MIT</sub>
     </td>
     <td width="33%" valign="top">
